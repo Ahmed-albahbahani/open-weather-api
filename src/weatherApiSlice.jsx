@@ -3,7 +3,7 @@ import axios from "axios";
 
 export const fetchWeather = createAsyncThunk("", async () => {
   const response = await axios.get(
-    "https://api.openweathermap.org/data/2.5/weather?lat=32.5726&lon=35.8358&appid=2d44b2e65342fe0fcd4b3a080299c29f",
+    "https://api.openweathermap.org/data/2.5/weather?lat=32.5726&lon=35.8358&appid={API-KEY}",
   );
 
   console.log(response);
