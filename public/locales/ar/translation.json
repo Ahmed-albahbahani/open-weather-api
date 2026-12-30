@@ -1,0 +1,20 @@
+{
+    "Irbid": "إربد",
+    "سحب كثيفة": "overcast clouds",
+    "الصغرى": "min",
+    "الكبرى": "max",
+    "min": "الصغرى",
+    "max": "الكبرى",
+    "broken clouds": "غيوم",
+    "clear sky": "سماء صافية",
+    "few clouds": "سحب قليلة",
+    "scattered clouds": "سحب متفرقة",
+    "overcast clouds": "سحب كثيفة",
+    "سحب متفرقة": "scattered clouds",
+    "thunderstorm": "عواصف رعدية",
+    "shower rain": "زخات مطر",
+    "light rain": "أمطار خفيفة",
+    "rain": "أمطار متوسطة",
+    "snow": "ثلوج",
+    "mist": "ضباب"
+}
